@@ -44,7 +44,7 @@ public class CyberarkVaultTestResource implements QuarkusTestResourceLifecycleMa
     private static final String CONJUR_DATA_KEY = "changeitchangeitchangeitchangeitchangeitIhc=";
     private static final String CONJUR_ACCOUNT = "myConjurAccount";
     private static final String POSTGRES_IMAGE = "mirror.gcr.io/postgres:17.5";
-    private static final String CONJUR_IMAGE = "mirror.gcr.io/cyberark/conjur:1.24.0";
+    private static final String CONJUR_IMAGE = "quay.io/harithanagothu/cyberark/conjur:1.24.0-final";
     private static final String CONJUR_CLI_IMAGE = "mirror.gcr.io/cyberark/conjur-cli:9";
     private static final String NGINX_IMAGE = "mirror.gcr.io/nginx:1.30.3-alpine3.23-perl";
     private static final int CONJUR_PORT = 80;
